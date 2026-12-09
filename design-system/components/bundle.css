@@ -329,6 +329,7 @@
 .uw-check[data-state="checked"] .uw-check__box, .uw-check[data-state="indeterminate"] .uw-check__box { background: var(--accent); border-color: var(--accent); }
 .uw-check[data-state="checked"] .uw-check__box svg, .uw-check[data-state="indeterminate"] .uw-check__box svg { opacity: 1; }
 .uw-check--radio .uw-check__box { border-radius: var(--radius-full); }
+.uw-check--radio .uw-check__box svg, .uw-check--radio[data-state="checked"] .uw-check__box svg { display: none; }
 .uw-check--radio[data-state="checked"] .uw-check__box { background: var(--surface); border: 5px solid var(--accent); }
 .uw-check__text small { display: block; color: var(--text-muted); font-size: 13px; line-height: 18px; }
 .uw-check:focus-visible .uw-check__box, .uw-check :focus-visible + .uw-check__box { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -350,7 +351,7 @@
 .uw-field__count { justify-self: end; font: 400 12px/16px var(--font-sans); color: var(--text-subtle); font-variant-numeric: tabular-nums; }
 
 /* Number input and period stepper */
-.uw-stepper { display: inline-flex; align-items: stretch; height: var(--control-md); border: 1px solid var(--border-strong); border-radius: var(--radius-md); background: var(--surface); overflow: hidden; }
+.uw-stepper { display: inline-flex; justify-self: start; align-items: stretch; height: var(--control-md); border: 1px solid var(--border-strong); border-radius: var(--radius-md); background: var(--surface); overflow: hidden; }
 .uw-stepper button { width: 34px; border: 0; background: transparent; color: var(--text-muted); cursor: pointer; display: grid; place-items: center; }
 .uw-stepper button:hover { background: var(--surface-raised); color: var(--text); }
 .uw-stepper button svg { width: 16px; height: 16px; }

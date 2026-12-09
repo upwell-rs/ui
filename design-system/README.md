@@ -82,11 +82,10 @@ The repos already have it: short declarative sentences that state what is true a
 
 ## Logo
 
-The org's current mark is AI-generated: a "U" of blue and orange strands, circuit nodes, rising bars and a gear. The candidates in **Logos** keep its ideas (strands, a rising node, Rust orange) and drop the noise. **None is final yet.** Until one is chosen, use `mark-strands-*` in the header as a placeholder. Rules once chosen:
-
+- **Mark:** `mark-strands-on-light` / `mark-strands-on-dark`, the nested U strands rising to a Rust-orange node. It keeps the ideas of the original AI-generated logo (strands, a rising node, orange) and drops the noise.
+- **App icon:** `app-icon-well`, a teal tile with a white U, a water line and an orange drop. For app icons, favicons and social avatars.
 - The mark stands alone. The name is set next to it in `sans` at weight 650, never drawn into the mark.
-- Use `*-on-light` on light themes and `*-on-dark` on dark themes. `app-icon-well` works on both and is the app/favicon tile.
-- Minimum size 16px. Clear space equals the orange node's diameter on all sides. Don't recolour, outline, add effects or rotate.
+- Use `*-on-light` on light themes and `*-on-dark` on dark themes. Minimum size 16px; clear space equals the orange node's diameter on all sides. Don't recolour, outline, add effects or rotate.
 
 ## One design, not a collection
 

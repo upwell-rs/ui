@@ -17,7 +17,7 @@ design-system/
       README.md          spec: when to use, rules, Svelte props API
       preview.html       live preview shown in the design system
     Cover/preview.html   design system cover
-  assets/Logos/          logo candidates (SVG) + README
+  assets/Logos/          the mark and app icon (SVG) + README
 scripts/tokens.ts        build tokens.css and check contrast
 adapters/
   tosic-uikit.css        upwell theme for @tosic/uikit
