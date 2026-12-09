@@ -1,0 +1,26 @@
+<!-- @dsCard height=288 -->
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:var(--surface)}
+.c{position:relative;width:960px;height:288px;overflow:hidden;background:var(--surface)}
+svg{position:absolute;left:0;top:0}
+.accent{fill:var(--accent)} .ink{fill:var(--text)} .rule{fill:var(--border-strong)} .signal{fill:var(--signal)}
+.cut{fill:none;stroke:var(--surface);stroke-width:12px;stroke-linecap:round}
+.t{position:absolute;left:48px;bottom:44px;max-width:440px;font-family:var(--font-sans)}
+.n{font-size:80px;line-height:.92;font-weight:650;letter-spacing:-0.03em;color:var(--text);margin:0}
+.g{font-size:14px;line-height:20px;color:var(--text-muted);margin:16px 0 0}
+</style></head><body><div class="c">
+<svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+<!-- blocks: accent 220x288 slab (bleeds top/bottom), text 140x176 bleeding top-right, border-strong 140x112 under it, signal disc r16 (space-8 diameter)
+     arrangement: one tall slab with an ink satellite stacked flush on the right edge, all right of x=600
+     pattern: literal motif (the logo's nested U strands) cut from the accent slab in surface, because the mark is strands rising to an orange node
+     scales: stroke space-3 (12px), strand gaps 28px, slab width = space-16 x 3.4, radius-lg (12px) on the free corners -->
+<rect class="accent" x="600" y="-12" width="220" height="312"/>
+<rect class="ink" x="820" y="-12" width="152" height="188" rx="12"/>
+<rect class="rule" x="820" y="176" width="152" height="124"/>
+<path class="cut" d="M622 120v40a88 88 0 0 0 176 0v-40"/>
+<path class="cut" d="M650 140v20a60 60 0 0 0 120 0v-20"/>
+<path class="cut" d="M678 160a32 32 0 0 0 64 0"/>
+<circle class="signal" cx="710" cy="72" r="16"/>
+</svg>
+<div class="t"><p class="n">upwell-rs</p><p class="g">Rust for long-running services. Calm, precise, explicit.</p></div>
+</div></body></html>

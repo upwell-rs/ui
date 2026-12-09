@@ -1,0 +1,7 @@
+<!-- @dsCard group="Forms" height=330 subtitle="Guided multi-step flow" -->
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0} .uw-root{padding:20px;min-height:100vh} .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center} .stack{display:grid;gap:12px} .lbl{font:500 12px/16px var(--font-sans);color:var(--text-subtle);margin:0 0 6px}</style></head>
+<body><div class="uw-root"><div class="uw-stepflow" style="max-width:560px">
+<ol class="uw-steps"><li data-state="done"><span class="uw-steps__bar"></span><span class="uw-steps__label">Project</span></li><li data-state="current"><span class="uw-steps__bar"></span><span class="uw-steps__label">Protocol</span></li><li><span class="uw-steps__bar"></span><span class="uw-steps__label">Features</span></li><li><span class="uw-steps__bar"></span><span class="uw-steps__label">Review</span></li></ol>
+<div><h3 class="uw-stepflow__title">Choose a protocol</h3><p class="uw-stepflow__desc">You can add the other one later with a feature flag.</p></div>
+<div class="uw-segmented" role="radiogroup" aria-label="Protocol"><button role="radio" aria-checked="true">HTTP</button><button role="radio" aria-checked="false">RPC</button><button role="radio" aria-checked="false">Both</button></div>
+<div class="uw-stepflow__actions"><button class="uw-button uw-button--ghost">Back</button><button class="uw-button uw-button--primary">Continue</button></div></div></div></body></html>

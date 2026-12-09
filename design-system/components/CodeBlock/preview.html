@@ -1,0 +1,16 @@
+<!-- @dsCard group="Content" height=300 subtitle="Code with file bar, lens colours, terminal" -->
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0} .uw-root{padding:20px;min-height:100vh} .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center} .stack{display:grid;gap:12px} .lbl{font:500 12px/16px var(--font-sans);color:var(--text-subtle);margin:0 0 6px}</style></head>
+<body><div class="uw-root"><div class="stack">
+<div class="uw-code"><div class="uw-code__bar"><span>src/main.rs</span><button class="uw-button uw-button--ghost uw-button--sm uw-button--icon" aria-label="Copy code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></button></div>
+<pre><span class="lens-macro">#[component]</span>
+<span class="tok-kw">struct</span> <span class="lens-type">Greeter</span> {
+    <span class="lens-value">greetings</span>: <span class="lens-type">AtomicU64</span>,
+}
+
+<span class="tok-kw">impl</span> <span class="lens-type">Greeter</span> {
+    <span class="tok-kw">fn</span> <span class="lens-callable">greet</span>(&amp;<span class="tok-kw">self</span>) -&gt; <span class="lens-type">String</span> {
+        <span class="tok-kw">self</span>.<span class="lens-value">greetings</span>.<span class="lens-callable">fetch_add</span>(<span class="tok-str">1</span>, <span class="lens-module">Ordering</span>::<span class="lens-value">Relaxed</span>);
+        <span class="lens-callable">format!</span>(<span class="tok-str">"hello"</span>)
+    }
+}</pre></div>
+<div class="uw-code"><pre><span class="prompt">$ </span>cargo add upwell --features axum</pre></div></div></div></body></html>
