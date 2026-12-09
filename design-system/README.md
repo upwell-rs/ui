@@ -88,6 +88,20 @@ The org's current mark is AI-generated: a "U" of blue and orange strands, circui
 - Use `*-on-light` on light themes and `*-on-dark` on dark themes. `app-icon-well` works on both and is the app/favicon tile.
 - Minimum size 16px. Clear space equals the orange node's diameter on all sides. Don't recolour, outline, add effects or rotate.
 
+## Components
+
+Component specs live under Components, grouped as Actions, Forms, Overlays, Navigation, Content, Data, Status, Docs, Site and App. Each spec has rules, a live preview, a Svelte props table and, where one exists, the existing code to start from.
+
+Every component is styled by plain `uw-` classes in `components/bundle.css` that read only tokens. Their states follow one contract, so a headless layer (Svelte, Astro or anything else) only has to emit attributes:
+
+- ARIA first: `aria-checked`, `aria-selected`, `aria-expanded`, `aria-current`, `aria-pressed`, `aria-invalid`, `aria-disabled`, `aria-sort`.
+- `data-state` where ARIA has nothing: `checked | unchecked | indeterminate` (checkbox), `active` (timeline, source line), `dragging` (split pane). `data-highlighted` marks the keyboard-active item in menus and listboxes.
+- No state classes (`.is-open`, `.active`). If a style needs a state, the state becomes an attribute.
+
+## Motion
+
+Quick and quiet. Colour and border changes 120ms ease; popovers, menus and dialogs fade and rise 8px over 160ms; sheets slide 240ms ease-out. Nothing bounces. With `prefers-reduced-motion`, movement becomes a fade and shimmer/spin stops or slows.
+
 ## Page patterns
 
 **Project site, front page** (top to bottom):
