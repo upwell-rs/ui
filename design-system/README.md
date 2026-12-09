@@ -90,7 +90,7 @@ The org's current mark is AI-generated: a "U" of blue and orange strands, circui
 
 ## Components
 
-Component specs live under Components, grouped as Actions, Forms, Overlays, Navigation, Content, Data, Status, Docs, Site and App. Each spec has rules, a live preview, a Svelte props table and, where one exists, the existing code to start from.
+Component specs live under Components, grouped as Actions, Forms, Overlays, Navigation, Content, Data, Status, Chat, Docs, Site and App. Each spec has rules, a live preview, a Svelte props table and, where one exists, the existing code to start from.
 
 Every component is styled by plain `uw-` classes in `components/bundle.css` that read only tokens. Their states follow one contract, so a headless layer (Svelte, Astro or anything else) only has to emit attributes:
 

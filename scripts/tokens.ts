@@ -91,6 +91,9 @@ const PAIRS: [string, string, number][] = [
 	['border-strong', 'surface', 3],
 	['border-strong', 'surface-raised', 3],
 	['signal', 'surface', 3],
+	// Text on solid status fills (used by the @tosic/uikit adapter).
+	['surface', 'tone-danger', 4.5],
+	['surface', 'tone-success', 4.5],
 	...['info', 'success', 'warning', 'danger'].flatMap((tone) => [
 		[`tone-${tone}`, `tone-${tone}-surface`, 4.5] as [string, string, number],
 		[`tone-${tone}`, 'surface', 4.5] as [string, string, number],

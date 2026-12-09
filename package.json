@@ -5,11 +5,12 @@
 	"license": "MIT",
 	"type": "module",
 	"repository": { "type": "git", "url": "git+https://github.com/upwell-rs/ui.git" },
-	"files": ["design-system/tokens.json", "design-system/tokens.css", "design-system/components/bundle.css", "design-system/assets"],
+	"files": ["design-system/tokens.json", "design-system/tokens.css", "design-system/components/bundle.css", "design-system/assets", "adapters"],
 	"exports": {
 		"./tokens.json": "./design-system/tokens.json",
 		"./tokens.css": "./design-system/tokens.css",
-		"./components.css": "./design-system/components/bundle.css"
+		"./components.css": "./design-system/components/bundle.css",
+		"./adapters/tosic-uikit.css": "./adapters/tosic-uikit.css"
 	},
 	"scripts": {
 		"build": "bun scripts/tokens.ts build",

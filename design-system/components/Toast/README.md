@@ -3,6 +3,7 @@ A brief, non-blocking message that confirms what the reader just did or reports 
 
 - Only for responses to the reader's own action ("Copied", "Settings saved", "Couldn't save"). Never for news, marketing or anything they must act on later: that's a `Banner`.
 - Success disappears after 4s (paused on hover/focus); errors stay until dismissed and offer Retry.
+- Progress toast: for a task the reader just started that takes a few seconds (export, upload). Spinner, name, a `ProgressBar`, Cancel; it turns into the success or error toast when done. Longer jobs belong in `TaskList`.
 - Success uses `role="status"`, errors `role="alert"`. At most 3 visible; older ones collapse.
 
 ## Props (Svelte API)
@@ -14,4 +15,4 @@ A brief, non-blocking message that confirms what the reader just did or reports 
 | `opts.action` | `{ label, onclick }` | — |  |
 | `opts.duration` | `number` | 4000 | ms; errors default to persistent |
 
-**Start from:** upwell-docs `Notifications.svelte` and `CopyButton.svelte`.
+**Start from:** upwell-docs `Notifications.svelte` and `CopyButton.svelte`; @tosic/uikit `Toaster`, `ProgressToast`, `LayeredToaster`.

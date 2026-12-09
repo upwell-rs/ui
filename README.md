@@ -19,6 +19,8 @@ design-system/
     Cover/preview.html   design system cover
   assets/Logos/          logo candidates (SVG) + README
 scripts/tokens.ts        build tokens.css and check contrast
+adapters/
+  tosic-uikit.css        upwell theme for @tosic/uikit
 ```
 
 The `design-system/` folder mirrors the design system's `project/` folder 1:1, so syncing is a copy with no mapping.
@@ -47,6 +49,20 @@ With no attribute, `:root` gets `deepwater-light`. Follow `prefers-color-scheme`
   <button class="uw-button uw-button--primary">Get started</button>
 </html>
 ```
+
+### With @tosic/uikit
+
+`adapters/tosic-uikit.css` maps the kit's `--ui-*` tokens onto upwell's, so its components (Button, Dialog, DataGrid, CommandMenu, …) take on the upwell look in all six themes:
+
+```css
+@import '@tosic/uikit/styles';           /* the kit */
+@import '@upwell/ui/tokens.css';
+@import '@upwell/ui/adapters/tosic-uikit.css';
+```
+
+Set `data-ui-theme` to the same mode as `data-theme` (`light` / `dark`) so the kit's `color-scheme` matches. Where the kit and the specs here differ in behaviour, the specs win; the adapter only covers the look.
+
+### Svelte components
 
 Svelte components are not in this repo yet. Each component's `README.md` specifies its props, so an implementation can follow the spec and reuse the `uw-` classes.
 

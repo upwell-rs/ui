@@ -1,0 +1,122 @@
+/*
+ * upwell theme for @tosic/uikit.
+ *
+ * Maps the kit's --ui-* tokens onto the upwell tokens, so every @tosic/uikit
+ * component follows the six upwell themes. Load after the kit's styles and
+ * after design-system/tokens.css. Unlayered on purpose: the kit declares its
+ * tokens in @layer ui-tokens, and unlayered declarations win.
+ *
+ *   <html data-theme="deepwater-dark" data-ui-theme="dark">
+ *
+ * data-theme picks the upwell palette and mode; set data-ui-theme to the same
+ * mode so the kit's color-scheme (scrollbars, form controls) matches.
+ */
+:root,
+[data-theme] {
+	/* Surfaces and text */
+	--ui-color-canvas: var(--surface);
+	--ui-color-background: var(--surface);
+	--ui-color-surface: var(--surface);
+	--ui-color-surface-muted: var(--surface-raised);
+	--ui-color-surface-hover: var(--surface-raised);
+	--ui-color-surface-active: var(--surface-sunken);
+	--ui-color-border: var(--border);
+	--ui-color-border-strong: var(--border-strong);
+	--ui-color-text: var(--text);
+	--ui-color-text-muted: var(--text-muted);
+
+	/* Accent */
+	--ui-color-accent: var(--accent);
+	--ui-color-accent-hover: var(--accent-hover);
+	--ui-color-accent-active: var(--accent-hover);
+	--ui-color-accent-subtle: var(--accent-surface);
+	--ui-color-accent-subtle-hover: var(--accent-surface);
+	--ui-color-accent-subtle-active: var(--accent-surface);
+	--ui-color-on-accent: var(--on-accent);
+	--ui-color-on-accent-subtle: var(--accent);
+	--ui-color-focus: var(--accent);
+
+	/* Status */
+	--ui-color-info: var(--tone-info);
+	--ui-color-info-subtle: var(--tone-info-surface);
+	--ui-color-info-border: color-mix(in srgb, var(--tone-info) 30%, transparent);
+	--ui-color-on-info-subtle: var(--tone-info);
+	--ui-color-success: var(--tone-success);
+	--ui-color-success-subtle: var(--tone-success-surface);
+	--ui-color-success-border: color-mix(in srgb, var(--tone-success) 30%, transparent);
+	--ui-color-on-success: var(--surface);
+	--ui-color-on-success-subtle: var(--tone-success);
+	--ui-color-warning: var(--tone-warning);
+	--ui-color-warning-subtle: var(--tone-warning-surface);
+	--ui-color-warning-border: color-mix(in srgb, var(--tone-warning) 30%, transparent);
+	--ui-color-on-warning-subtle: var(--tone-warning);
+	--ui-color-danger: var(--tone-danger);
+	--ui-color-danger-hover: var(--tone-danger);
+	--ui-color-danger-active: var(--tone-danger);
+	--ui-color-danger-subtle: var(--tone-danger-surface);
+	--ui-color-danger-border: color-mix(in srgb, var(--tone-danger) 30%, transparent);
+	--ui-color-danger-focus: var(--tone-danger);
+	--ui-color-on-danger: var(--surface);
+	--ui-color-on-danger-subtle: var(--tone-danger);
+}
+
+:root {
+	/* Type, space, radius */
+	--ui-font-sans: var(--font-sans);
+	--ui-font-mono: var(--font-mono);
+	--ui-space-1: var(--space-1);
+	--ui-space-2: var(--space-2);
+	--ui-space-3: var(--space-3);
+	--ui-space-4: var(--space-4);
+	--ui-space-5: 20px;
+	--ui-space-6: var(--space-6);
+	--ui-space-8: var(--space-8);
+	--ui-radius-sm: var(--radius-sm);
+	--ui-radius-md: var(--radius-md);
+	--ui-radius-lg: var(--radius-lg);
+	--ui-radius-pill: var(--radius-full);
+
+	/* Borders, not shadows; quiet motion */
+	--ui-shadow-sm: none;
+	--ui-shadow-md: var(--shadow-sm);
+	--ui-button-shadow: none;
+	--ui-button-shadow-hover: none;
+	--ui-popover-shadow: var(--shadow-popover);
+	--ui-menu-shadow: var(--shadow-popover);
+	--ui-listbox-shadow: var(--shadow-popover);
+	--ui-dialog-shadow: var(--shadow-popover);
+	--ui-dialog-backdrop: var(--scrim);
+	--ui-dialog-backdrop-filter: none;
+	--ui-duration-fast: 120ms;
+	--ui-duration-normal: 160ms;
+	--ui-focus-ring-width: 2px;
+	--ui-focus-ring-offset: 2px;
+
+	/* Control sizes: 28 / 36 / 44 */
+	--ui-input-height: var(--control-md);
+	--ui-button-height-small: var(--control-sm);
+	--ui-button-height-medium: var(--control-md);
+	--ui-button-height-large: var(--control-lg);
+	--ui-toggle-height-small: var(--control-sm);
+	--ui-toggle-height-medium: var(--control-md);
+	--ui-toggle-height-large: var(--control-lg);
+	--ui-tabs-height-medium: 40px;
+	--ui-menu-item-height: 32px;
+	--ui-listbox-option-height: 32px;
+
+	/* Weights: the kit leans heavier than upwell */
+	--ui-button-font-weight: 500;
+	--ui-badge-font-weight: 500;
+	--ui-menu-font-weight: 400;
+	--ui-listbox-font-weight: 400;
+	--ui-tabs-font-weight: 500;
+	--ui-dialog-title-weight: 600;
+
+	/* Dialog widths match the upwell Dialog spec */
+	--ui-dialog-width-small: 440px;
+	--ui-dialog-width-medium: 520px;
+	--ui-dialog-width-large: 640px;
+}
+
+[data-theme$='-dark'] { color-scheme: dark; }
+[data-theme$='-light'] { color-scheme: light; }
