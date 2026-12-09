@@ -14,4 +14,4 @@ Steps through a sequence of periods (months, weeks, releases) with previous/next
 | `min / max` | `Period` | — |  |
 | `format` | `(p) => string` | locale month |  |
 
-**Start from:** homeledger-web `PeriodSelector.svelte`.
+**Existing behaviour to reuse (not its look):** homeledger-web `PeriodSelector.svelte`.

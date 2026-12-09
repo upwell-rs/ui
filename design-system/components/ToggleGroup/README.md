@@ -14,4 +14,4 @@ Buttons that stay pressed: formatting, view options, filters in a toolbar. `.uw-
 | `items` | `{ value, label, icon? }[]` | — | ToggleGroup |
 | `size` | `'sm' \| 'md'` | 'sm' |  |
 
-**Start from:** @tosic/uikit `Toggle`, `ToggleGroup`.
+**Existing behaviour to reuse (not its look):** @tosic/uikit `Toggle`, `ToggleGroup`.

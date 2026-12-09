@@ -12,4 +12,4 @@ On submit of a long form with errors: a danger box at the top listing each probl
 | `issues` | `{ field, label, message }[]` | — |  |
 | `title` | `string` | 'Fix N fields' |  |
 
-**Start from:** @tosic/uikit `ValidationSummary`.
+**Existing behaviour to reuse (not its look):** @tosic/uikit `ValidationSummary`.

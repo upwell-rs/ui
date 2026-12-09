@@ -15,4 +15,4 @@ An editable code area for config files and expressions, styled from the tokens: 
 | `completions` | `CompletionSource` | — |  |
 | `readonly` | `boolean` | false |  |
 
-**Start from:** gsm-mc-beta-ui `config/RawEditor.svelte` + `config/editor/*` (theme, languages, completions); gsm-ui `ConfigJsonEditor.svelte`; homeledger-web `FormulaEditor.svelte`.
+**Existing behaviour to reuse (not its look):** gsm-mc-beta-ui `config/RawEditor.svelte` + `config/editor/*` (theme, languages, completions); gsm-ui `ConfigJsonEditor.svelte`; homeledger-web `FormulaEditor.svelte`.

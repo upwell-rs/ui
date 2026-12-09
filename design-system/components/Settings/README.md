@@ -14,4 +14,4 @@ Settings pages built from sections (`.uw-settings`: title, one-line description)
 | `danger` | `boolean` | false |  |
 | `children` | `Snippet` | — | SettingRows |
 
-**Start from:** homeledger-web `HouseholdSettingsCard.svelte`, `MemberSettingsCard.svelte`, `LeaveHouseholdCard.svelte`, `ProfileEditor.svelte`.
+**Existing behaviour to reuse (not its look):** homeledger-web `HouseholdSettingsCard.svelte`, `MemberSettingsCard.svelte`, `LeaveHouseholdCard.svelte`, `ProfileEditor.svelte`.

@@ -11,4 +11,4 @@ Previous and next page in reading order, at the end of a guide. `.uw-pagenav`: t
 |---|---|---|---|
 | `previous / next` | `{ title, href }` | — |  |
 
-**Start from:** upwell-docs `PageNav.svelte`, `ReferenceNote.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `PageNav.svelte`, `ReferenceNote.svelte`.

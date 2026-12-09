@@ -15,4 +15,4 @@ Sign in, sign up and accept-invite screens. `.uw-auth`: a centred 380px card wit
 | `onsubmit` | `(data) => Promise` | — |  |
 | `error` | `string` | — |  |
 
-**Start from:** homeledger-web `AuthForm.svelte`, `InviteFlow.svelte`.
+**Existing behaviour to reuse (not its look):** homeledger-web `AuthForm.svelte`, `InviteFlow.svelte`.

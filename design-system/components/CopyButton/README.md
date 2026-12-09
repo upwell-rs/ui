@@ -12,4 +12,4 @@ Copies a string and confirms it. A `Button` or `IconButton` whose icon swaps to 
 | `label` | `string` | 'Copy' |  |
 | `describes` | `string` | text | What the toast names as copied |
 
-**Start from:** upwell-docs `CopyButton.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `CopyButton.svelte`.

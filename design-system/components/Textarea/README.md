@@ -16,4 +16,4 @@ Multi-line text entry. `.uw-textarea` inside a `.uw-field`, same border, radius 
 | `code` | `boolean` | false | Mono style |
 | `autogrow` | `boolean` | true |  |
 
-**Start from:** homeledger-web `FormulaEditor.svelte` for the code variant.
+**Existing behaviour to reuse (not its look):** homeledger-web `FormulaEditor.svelte` for the code variant.

@@ -15,4 +15,4 @@ A canvas of nodes and edges: crate dependencies, CI pipelines, service maps. `.u
 | `selected` | `string` | — | Bindable |
 | `layout` | `'lr' \| 'tb' \| 'manual'` | 'lr' |  |
 
-**Start from:** @tosic/uikit `graph` (+ `styles/graph.css`, @xyflow/svelte).
+**Existing behaviour to reuse (not its look):** @tosic/uikit `graph` (+ `styles/graph.css`, @xyflow/svelte).

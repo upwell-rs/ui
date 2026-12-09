@@ -88,6 +88,15 @@ The org's current mark is AI-generated: a "U" of blue and orange strands, circui
 - Use `*-on-light` on light themes and `*-on-dark` on dark themes. `app-icon-well` works on both and is the app/favicon tile.
 - Minimum size 16px. Clear space equals the orange node's diameter on all sides. Don't recolour, outline, add effects or rotate.
 
+## One design, not a collection
+
+The existing upwell and personal projects grew their UI piece by piece: different kits, token names, radii, weights, shadows, spacing and copy styles. None of that carries over. This system replaces all of it.
+
+- **The specs here are the source of truth.** Where a spec names existing code, that code shows *behaviour* worth keeping (keyboard handling, states, edge cases), never its look, sizes or wording.
+- **Porting a component means rebuilding it to the spec:** upwell tokens only (no hex values, no Tailwind palette classes, no `--hl-*` or `--ui-*` names in component styles), the type scale, the 4px spacing steps, `radius-md` on controls and `radius-lg` on containers, `border-strong` on control edges, the focus ring, the state contract above, and the voice rules for every label.
+- **No one-off variants.** If a screen needs something the spec doesn't cover, extend the spec first, then build it. Two components that look alike must be the same component.
+- **@tosic/uikit through the adapter is a bridge, not the target.** It makes existing screens look like upwell while they are rebuilt; where its sizes, layouts or behaviour differ from a spec, the spec wins.
+
 ## Components
 
 Component specs live under Components, grouped as Actions, Forms, Overlays, Navigation, Content, Data, Status, Chat, Docs, Site and App. Each spec has rules, a live preview, a Svelte props table and, where one exists, the existing code to start from.

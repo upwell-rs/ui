@@ -14,4 +14,4 @@ A panel that slides over the page from an edge: mobile navigation, filters, an i
 | `title` | `Content` | — |  |
 | `children / footer` | `Snippet` | — |  |
 
-**Start from:** upwell-docs `MobileNav.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `MobileNav.svelte`.

@@ -14,4 +14,4 @@ Two panes with a draggable divider: sidebar and content, source tree and code, l
 | `label` | `string` | — | What's being resized |
 | `start / end` | `Snippet` | — | Panes |
 
-**Start from:** upwell-docs `PaneResizer.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `PaneResizer.svelte`.

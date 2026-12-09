@@ -16,4 +16,4 @@ The frame of a desktop-style app (web or native): `.uw-app` grid with a `__sideb
 | `children` | `Snippet` | — | Content |
 | `sidebarWidth` | `number` | 220 | Bindable |
 
-**Start from:** upwell-docs `DocsShell.svelte` / `DocsAppFrame.svelte`; homeledger-web `LedgerShell.svelte`, `Sidebar.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `DocsShell.svelte` / `DocsAppFrame.svelte`; homeledger-web `LedgerShell.svelte`, `Sidebar.svelte`.

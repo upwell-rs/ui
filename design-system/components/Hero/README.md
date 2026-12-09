@@ -15,4 +15,4 @@ The front page's opening and closing sections. **Hero** (`.uw-hero`): an optiona
 | `primary / secondary` | `{ label, href }` | — |  |
 | `announcement` | `{ label, href }` | — |  |
 
-**Start from:** momentous `modules/home/HeroSection.astro`, `StatsSection.astro`, `CTASection.astro` (Astro section pattern).
+**Existing behaviour to reuse (not its look):** momentous `modules/home/HeroSection.astro`, `StatsSection.astro`, `CTASection.astro` (Astro section pattern).

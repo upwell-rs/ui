@@ -18,4 +18,4 @@ One chat message: avatar with presence, author, time, body. Consecutive messages
 | `state` | `'sent' \| 'pending' \| 'failed'` | 'sent' |  |
 | `mention` | `boolean` | false |  |
 
-**Start from:** voxa-web `MessageBubble.svelte`, `MemberItem.svelte`; voxa desktop-app `components/message_bubble.rs`, `content/chat_area.rs`.
+**Existing behaviour to reuse (not its look):** voxa-web `MessageBubble.svelte`, `MemberItem.svelte`; voxa desktop-app `components/message_bubble.rs`, `content/chat_area.rs`.

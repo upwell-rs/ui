@@ -13,4 +13,4 @@ Rust API reference blocks: a symbol's signature (`.uw-signature`, mono on `surfa
 | `only / except` | `string[]` | — |  |
 | `kinds` | `MemberKind[]` | all |  |
 
-**Start from:** upwell-docs `RustSignature.svelte`, `SymbolSignature.svelte`, `SymbolMembers.svelte`, `SymbolMemberRow.svelte`, `SymbolMeta.svelte`, `SymbolImpls.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `RustSignature.svelte`, `SymbolSignature.svelte`, `SymbolMembers.svelte`, `SymbolMemberRow.svelte`, `SymbolMeta.svelte`, `SymbolImpls.svelte`.

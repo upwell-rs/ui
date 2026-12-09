@@ -12,4 +12,4 @@ The live state of something that runs: a server, a service, a deploy, a connecti
 | `state` | `'running' \| 'starting' \| 'stopping' \| 'stopped' \| 'degraded' \| 'failed' \| 'deleted'` | — |  |
 | `label` | `string` | from state | Override the word |
 
-**Start from:** gsm-ui `ServerStatusChip.svelte`, `ServerLifecycleChip.svelte`, `ServerLifecycleBanner.svelte`.
+**Existing behaviour to reuse (not its look):** gsm-ui `ServerStatusChip.svelte`, `ServerLifecycleChip.svelte`, `ServerLifecycleBanner.svelte`.

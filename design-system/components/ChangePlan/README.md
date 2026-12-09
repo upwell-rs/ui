@@ -13,4 +13,4 @@ A review of what an action will do before it's run: publishing, importing, apply
 | `changes` | `{ op, name, detail? }[]` | — |  |
 | `group` | `(c) => string` | — |  |
 
-**Start from:** gsm-mc-beta-ui `publish/PlanSummary.svelte`, `ModPlanCard`, `ConfigPlanCard`, `plan/PlanDialog.svelte`, `jars/review.ts`.
+**Existing behaviour to reuse (not its look):** gsm-mc-beta-ui `publish/PlanSummary.svelte`, `ModPlanCard`, `ConfigPlanCard`, `plan/PlanDialog.svelte`, `jars/review.ts`.

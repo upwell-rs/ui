@@ -7,3 +7,4 @@
 - Every component folder has a `README.md` (first sentence = summary, rules, a "Props (Svelte API)" table) and a `preview.html` (line 1 is the `<!-- @dsCard ... -->` marker).
 - Syncing to the design system: copy `design-system/**` to the artifact's `project/**`. Logos under `assets/` are uploads in the artifact, recorded in its `design-system.json` index. Update `tokens.json` `meta.ref` to `master@<short sha>`.
 - Voice for all copy: plain, declarative, sentence case, no exclamation marks or emoji (see `design-system/README.md`).
+- Existing UI in other repos (upwell-docs, homeledger, gsm, voxa, momentous, @tosic/uikit) was built ad hoc. Use it only for behaviour; rebuild visuals to the specs here. Never copy its colours, sizes, radii, shadows or copy.

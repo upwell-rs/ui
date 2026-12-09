@@ -14,4 +14,4 @@ A measured amount within a known range where the level itself means something: m
 | `label` | `Content` | — |  |
 | `valueLabel` | `Content` | — |  |
 
-**Start from:** @tosic/uikit `Meter`.
+**Existing behaviour to reuse (not its look):** @tosic/uikit `Meter`.

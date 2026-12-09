@@ -12,4 +12,4 @@ Facts about one thing as key-value pairs: IDs, dates, owners, labels. `.uw-dl` (
 | `items` | `{ term, value, mono?, copy? }[]` | — |  |
 | `layout` | `'inline' \| 'stacked'` | 'inline' |  |
 
-**Start from:** gsm-ui `ServerLabels.svelte`, `ServerAudit.svelte`, `ServerSchemaRef.svelte`.
+**Existing behaviour to reuse (not its look):** gsm-ui `ServerLabels.svelte`, `ServerAudit.svelte`, `ServerSchemaRef.svelte`.

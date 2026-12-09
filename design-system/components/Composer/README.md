@@ -16,4 +16,4 @@ The message input at the bottom of a conversation: attach, an auto-growing texta
 | `typing` | `string[]` | [] | Names |
 | `ontyping` | `() => void` | — | Throttled |
 
-**Start from:** voxa-web `MessageInput.svelte`, `TypingIndicator.svelte`.
+**Existing behaviour to reuse (not its look):** voxa-web `MessageInput.svelte`, `TypingIndicator.svelte`.

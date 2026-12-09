@@ -16,4 +16,4 @@ How a view shows the states of data it fetches: loading, error, empty, refreshin
 | `loading / error / empty` | `Snippet` | defaults |  |
 | `children` | `Snippet<[data]>` | — |  |
 
-**Start from:** gpui-fetch `QueryState` (stale data kept on refetch and failure) for the native side.
+**Existing behaviour to reuse (not its look):** gpui-fetch `QueryState` (stale data kept on refetch and failure) for the native side.

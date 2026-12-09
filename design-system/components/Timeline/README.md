@@ -11,4 +11,4 @@ A vertical history of events: a release history, an item's change log, a bill's 
 | `items` | `{ title, meta?, date, active? }[]` | — |  |
 | `item` | `Snippet` | — | Custom row |
 
-**Start from:** homeledger-web `OccurrenceHistoryList.svelte`, `BillHistoryEditor.svelte`.
+**Existing behaviour to reuse (not its look):** homeledger-web `OccurrenceHistoryList.svelte`, `BillHistoryEditor.svelte`.

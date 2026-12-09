@@ -60,7 +60,7 @@ With no attribute, `:root` gets `deepwater-light`. Follow `prefers-color-scheme`
 @import '@upwell/ui/adapters/tosic-uikit.css';
 ```
 
-Set `data-ui-theme` to the same mode as `data-theme` (`light` / `dark`) so the kit's `color-scheme` matches. Where the kit and the specs here differ in behaviour, the specs win; the adapter only covers the look.
+Set `data-ui-theme` to the same mode as `data-theme` (`light` / `dark`) so the kit's `color-scheme` matches. The adapter is a bridge for existing screens while they are rebuilt to the specs, not the end state: it only maps colours, type, radii and sizes, and where the kit's layout or behaviour differs from a spec, the spec wins.
 
 ### Svelte components
 

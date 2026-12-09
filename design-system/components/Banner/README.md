@@ -12,4 +12,4 @@ A full-width notice at the top of a page or app about the page as a whole: an ol
 | `dismissible` | `boolean` | false |  |
 | `children` | `Snippet` | — |  |
 
-**Start from:** docs-kit `ReleaseNotice.svelte`.
+**Existing behaviour to reuse (not its look):** docs-kit `ReleaseNotice.svelte`.

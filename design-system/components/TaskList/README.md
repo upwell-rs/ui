@@ -12,4 +12,4 @@ Background jobs and what happened to them: installs, exports, backups, deploys. 
 | `tasks` | `TaskRecord[]` | — | `{ id, title, detail?, state, progress?, startedAt, finishedAt? }` |
 | `oncancel / onretry` | `(id) => void` | — |  |
 
-**Start from:** gsm-mc-beta-ui `activity/TaskRow.svelte`.
+**Existing behaviour to reuse (not its look):** gsm-mc-beta-ui `activity/TaskRow.svelte`.

@@ -14,4 +14,4 @@ A narrow vertical strip of large icon buttons for switching between top-level sp
 | `current` | `string` | — |  |
 | `onselect` | `(id) => void` | — |  |
 
-**Start from:** voxa-web `ServerIcon.svelte`; voxa desktop-app `views/chat/tab_rail.rs`, `components/server_icon.rs`.
+**Existing behaviour to reuse (not its look):** voxa-web `ServerIcon.svelte`; voxa desktop-app `views/chat/tab_rail.rs`, `components/server_icon.rs`.

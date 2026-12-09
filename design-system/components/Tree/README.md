@@ -15,4 +15,4 @@ Nested, collapsible items: the docs sidebar, symbol trees, file trees. `.uw-tree
 | `open` | `Set<string>` | path to current | Bindable |
 | `truncate` | `boolean` | false |  |
 
-**Start from:** upwell-docs `NavigationTree.svelte` / `NavigationTreeNode.svelte`, docs-kit `SourceTree.svelte`, `SymbolsSidebar.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `NavigationTree.svelte` / `NavigationTreeNode.svelte`, docs-kit `SourceTree.svelte`, `SymbolsSidebar.svelte`.

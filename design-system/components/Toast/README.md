@@ -15,4 +15,4 @@ A brief, non-blocking message that confirms what the reader just did or reports 
 | `opts.action` | `{ label, onclick }` | — |  |
 | `opts.duration` | `number` | 4000 | ms; errors default to persistent |
 
-**Start from:** upwell-docs `Notifications.svelte` and `CopyButton.svelte`; @tosic/uikit `Toaster`, `ProgressToast`, `LayeredToaster`.
+**Existing behaviour to reuse (not its look):** upwell-docs `Notifications.svelte` and `CopyButton.svelte`; @tosic/uikit `Toaster`, `ProgressToast`, `LayeredToaster`.

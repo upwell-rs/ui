@@ -16,4 +16,4 @@ Search across everything and jump to it: guides, symbols, settings, actions. A n
 | `onselect` | `(result) => void` | — |  |
 | `recent` | `Result[]` | — | Shown for an empty query |
 
-**Start from:** upwell-docs `Search.svelte` + `search/*` (dialog, listbox, filters, degraded status) and `Shortcuts.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `Search.svelte` + `search/*` (dialog, listbox, filters, degraded status) and `Shortcuts.svelte`.

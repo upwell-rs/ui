@@ -10,4 +10,4 @@ The path to the current page: release, section, page. `.uw-breadcrumbs` `<nav>` 
 |---|---|---|---|
 | `items` | `{ label, href? }[]` | — | Last item is the current page |
 
-**Start from:** upwell-docs `Breadcrumbs.svelte` and source viewer `SourceBreadcrumbs.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `Breadcrumbs.svelte` and source viewer `SourceBreadcrumbs.svelte`.

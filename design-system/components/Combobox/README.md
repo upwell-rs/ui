@@ -18,4 +18,4 @@ A text input that filters a list as you type and picks one (or several) values. 
 | `creatable` | `boolean` | false |  |
 | `item` | `Snippet<[T, ranges]>` | — | Custom row |
 
-**Start from:** upwell-docs `search/SearchInput.svelte`, `SearchResults.svelte` and `Highlight.svelte` (listbox, active option, match ranges).
+**Existing behaviour to reuse (not its look):** upwell-docs `search/SearchInput.svelte`, `SearchResults.svelte` and `Highlight.svelte` (listbox, active option, match ranges).

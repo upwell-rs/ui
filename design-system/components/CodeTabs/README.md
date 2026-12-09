@@ -11,4 +11,4 @@ One code block with several variants switched in its bar: `cargo add` vs `Cargo.
 | `tabs` | `{ label, code, lang }[]` | — |  |
 | `syncKey` | `string` | label set |  |
 
-**Start from:** upwell-docs `Tabs.svelte` + `PackageInstall.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `Tabs.svelte` + `PackageInstall.svelte`.

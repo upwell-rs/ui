@@ -13,4 +13,4 @@ A rich preview that opens when hovering or focusing a link: a symbol in a code b
 | `data` | `SymbolCardData` | — |  |
 | `openDelay` | `number` | 500 | ms |
 
-**Start from:** upwell-docs `SymbolCard.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `SymbolCard.svelte`.

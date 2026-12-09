@@ -14,4 +14,4 @@ One item at a time with previous/next and position dots: screenshots on a produc
 | `index` | `number` | 0 | Bindable |
 | `loop` | `boolean` | false |  |
 
-**Start from:** @tosic/uikit `Carousel` (used by gsm-mc-beta-ui).
+**Existing behaviour to reuse (not its look):** @tosic/uikit `Carousel` (used by gsm-mc-beta-ui).

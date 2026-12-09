@@ -11,4 +11,4 @@ Keyboard keys (`.uw-kbd`) and the panel listing every shortcut, opened with `?`.
 |---|---|---|---|
 | `shortcuts` | `{ keys: string[], label, run }[]` | — |  |
 
-**Start from:** upwell-docs `Shortcuts.svelte` (TanStack Hotkeys).
+**Existing behaviour to reuse (not its look):** upwell-docs `Shortcuts.svelte` (TanStack Hotkeys).

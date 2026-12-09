@@ -13,4 +13,4 @@ The "On this page" rail beside a guide, read from the rendered headings (h2, h3)
 | `key` | `string` | — | Changes on navigation |
 | `levels` | `number[]` | [2, 3] |  |
 
-**Start from:** upwell-docs `TableOfContents.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `TableOfContents.svelte`.

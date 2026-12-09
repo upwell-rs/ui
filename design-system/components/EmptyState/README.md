@@ -16,4 +16,4 @@ What to show where content will be: a first-run list, a search with no results, 
 | `actions` | `Snippet` | — |  |
 | `plain` | `boolean` | false |  |
 
-**Start from:** @tosic/uikit `EmptyState`; gsm-ui `ConfigEmptyState.svelte`.
+**Existing behaviour to reuse (not its look):** @tosic/uikit `EmptyState`; gsm-ui `ConfigEmptyState.svelte`.

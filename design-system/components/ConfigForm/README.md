@@ -16,4 +16,4 @@ Edits a config file through a form generated from its schema: sections (`__secti
 | `issues` | `Record<string, string>` | — |  |
 | `mode` | `'form' \| 'raw'` | 'form' | Bindable |
 
-**Start from:** gsm-mc-beta-ui `config/ConfigForm`, `ConfigSection`, `ConfigField`, `ConfigEditorPane`; gsm-ui `schema/SchemaForm`, `SchemaField`, `SchemaHintsDisplay`; voxa desktop-app `widgets/form` (typed fields and validators).
+**Existing behaviour to reuse (not its look):** gsm-mc-beta-ui `config/ConfigForm`, `ConfigSection`, `ConfigField`, `ConfigEditorPane`; gsm-ui `schema/SchemaForm`, `SchemaField`, `SchemaHintsDisplay`; voxa desktop-app `widgets/form` (typed fields and validators).

@@ -13,4 +13,4 @@ The `cargo add` line for a crate with its features, as a terminal `CodeBlock` wi
 | `pin` | `boolean` | false |  |
 | `version` | `string` | — |  |
 
-**Start from:** upwell-docs `PackageInstall.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `PackageInstall.svelte`.

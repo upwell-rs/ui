@@ -18,4 +18,4 @@ Rows of records with several comparable columns: crates, releases, jobs, members
 | `getKey` | `(row) => Key` | — |  |
 | `virtual` | `boolean` | false |  |
 
-**Start from:** docs-kit `SymbolsIndex.svelte` (virtualised index) and homeledger kit `VirtualList`.
+**Existing behaviour to reuse (not its look):** docs-kit `SymbolsIndex.svelte` (virtualised index) and homeledger kit `VirtualList`.

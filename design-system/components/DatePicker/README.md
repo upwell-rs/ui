@@ -16,4 +16,4 @@ A date or date range: a `TextField` that accepts typed dates, with a calendar ic
 | `disabled` | `(d) => boolean` | — | Unavailable days |
 | `locale` | `string` | document |  |
 
-**Start from:** @tosic/uikit `DatePicker`.
+**Existing behaviour to reuse (not its look):** @tosic/uikit `DatePicker`.

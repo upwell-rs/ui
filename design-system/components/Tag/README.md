@@ -12,4 +12,4 @@ A small, often removable value: selected features, applied filters, topics. `.uw
 | `onremove` | `() => void` | — | Shows the remove button |
 | `mono` | `boolean` | false |  |
 
-**Start from:** upwell-docs `TopicFilter.svelte` for chips.
+**Existing behaviour to reuse (not its look):** upwell-docs `TopicFilter.svelte` for chips.

@@ -18,4 +18,4 @@ One manageable item in a library or list: a mod, a server, a tenant, a crate. `.
 | `actions` | `Snippet` | — |  |
 | `selected` | `boolean` | — | Bindable; shows the checkbox |
 
-**Start from:** gsm-mc-beta-ui `ModCard.svelte`, `discover/ResultCard.svelte`, `library/ModStatus.svelte`; gsm-ui `ServerListCard.svelte`, `TenantListCard.svelte`.
+**Existing behaviour to reuse (not its look):** gsm-mc-beta-ui `ModCard.svelte`, `discover/ResultCard.svelte`, `library/ModStatus.svelte`; gsm-ui `ServerListCard.svelte`, `TenantListCard.svelte`.

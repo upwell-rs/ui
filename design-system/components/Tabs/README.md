@@ -14,4 +14,4 @@ Alternative versions of the same content, one shown at a time: two protocols, tw
 | `initial` | `string` | first |  |
 | `syncKey` | `string` | — | Tab sets with the same key switch together |
 
-**Start from:** upwell-docs `Tabs.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `Tabs.svelte`.

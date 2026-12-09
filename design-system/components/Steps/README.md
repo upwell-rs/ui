@@ -11,4 +11,4 @@ An ordered procedure inside a guide. `.uw-steps-doc`: each step has a numbered 2
 |---|---|---|---|
 | `children` | `Snippet` | — | Content with h3 headings |
 
-**Start from:** upwell-docs `Steps.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `Steps.svelte`.

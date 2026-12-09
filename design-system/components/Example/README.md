@@ -11,4 +11,4 @@ Several code blocks that together make one worked example (a source file and its
 | `title` | `string` | — | Caption |
 | `children` | `Snippet` | — | CodeBlocks |
 
-**Start from:** upwell-docs `Example.svelte`.
+**Existing behaviour to reuse (not its look):** upwell-docs `Example.svelte`.

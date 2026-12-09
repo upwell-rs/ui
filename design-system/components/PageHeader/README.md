@@ -16,4 +16,4 @@ The top of an app page: optional `Breadcrumbs`, the title (h1, 24px) with an opt
 | `actions` | `Snippet` | — |  |
 | `tabs` | `Snippet` | — |  |
 
-**Start from:** gsm-ui `PageHeader.svelte`, `ServerIdentityHeader.svelte`; homeledger-web `FamilyPageHeader.svelte`.
+**Existing behaviour to reuse (not its look):** gsm-ui `PageHeader.svelte`, `ServerIdentityHeader.svelte`; homeledger-web `FamilyPageHeader.svelte`.

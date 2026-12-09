@@ -16,4 +16,4 @@ A small `Dialog` (`role="alertdialog"`) that asks before an action: heading as a
 | `requireText` | `string` | — | Type-to-confirm |
 | `returns` | `Promise<boolean>` |  | From `confirm()` |
 
-**Start from:** gsm-mc-beta-ui `ConfirmDialog.svelte` + `ConfirmHost.svelte`.
+**Existing behaviour to reuse (not its look):** gsm-mc-beta-ui `ConfirmDialog.svelte` + `ConfirmHost.svelte`.

@@ -14,4 +14,4 @@ Tabs for things the person opened, like an editor: config files, consoles, chats
 | `onclose` | `(id) => void` | — |  |
 | `onadd` | `() => void` | — |  |
 
-**Start from:** @tosic/uikit `Tabs` (TabsAction, TabsTabReorderControl, closable tabs).
+**Existing behaviour to reuse (not its look):** @tosic/uikit `Tabs` (TabsAction, TabsTabReorderControl, closable tabs).

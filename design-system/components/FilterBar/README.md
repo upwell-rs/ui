@@ -14,4 +14,4 @@ The controls above a list or table: search, facet chips, a result count, and the
 | `count / total` | `number` | — |  |
 | `layout` | `'grid' \| 'list'` | — | Bindable; omit to hide the toggle |
 
-**Start from:** gsm-ui `ListFilter.svelte`; gsm-mc-beta-ui `library/FacetChip.svelte`; upwell-docs `TopicFilter.svelte`.
+**Existing behaviour to reuse (not its look):** gsm-ui `ListFilter.svelte`; gsm-mc-beta-ui `library/FacetChip.svelte`; upwell-docs `TopicFilter.svelte`.

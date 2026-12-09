@@ -12,4 +12,4 @@ A grid of images (screenshots, media) that open in a lightbox. `.uw-gallery` aut
 | `images` | `{ src, alt, caption?, width, height }[]` | — |  |
 | `open` | `number \| null` | null | Bindable index |
 
-**Start from:** gsm-mc-beta-ui `mod-info/ModGallery.svelte` (and the Carousel from @tosic/uikit).
+**Existing behaviour to reuse (not its look):** gsm-mc-beta-ui `mod-info/ModGallery.svelte` (and the Carousel from @tosic/uikit).

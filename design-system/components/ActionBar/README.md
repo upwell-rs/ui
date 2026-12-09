@@ -18,4 +18,4 @@ A bar that floats at the bottom centre of the view while something is pending: *
 | `children` | `Snippet` | — | Actions |
 | `height` | `number` |  | Bindable; measured |
 
-**Start from:** gsm-mc-beta-ui `FloatingBar.svelte`, `config/DirtyBar.svelte`, `library/SelectionBar.svelte`.
+**Existing behaviour to reuse (not its look):** gsm-mc-beta-ui `FloatingBar.svelte`, `config/DirtyBar.svelte`, `library/SelectionBar.svelte`.

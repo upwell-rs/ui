@@ -14,4 +14,4 @@ Browse a crate's source in the docs: a file `Tree` on the left, breadcrumbs and 
 | `version` | `string` | — |  |
 | `file` | `SourceFile` | — |  |
 
-**Start from:** docs-kit `SourceViewer.svelte` and `source-viewer/*` (tree, breadcrumbs, code, markdown, directory, candidates).
+**Existing behaviour to reuse (not its look):** docs-kit `SourceViewer.svelte` and `source-viewer/*` (tree, breadcrumbs, code, markdown, directory, candidates).
